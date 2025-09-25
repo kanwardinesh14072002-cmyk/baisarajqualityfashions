@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmation | Baisaraj Quality Fashions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Baisaraj Quality Fashions</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+  <section class="confirmation">
+    <h3>Your Order is Confirmed 🎉</h3>
+    <p class="order-id">Order Number: <span id="order-id"></span></p>
+    <h3>Your Order Summary</h3>
+    <table id="confirmation-table"><thead><tr><th>Product</th><th>Qty</th><th>Price (₹)</th></tr></thead><tbody></tbody></table>
+    <h3 id="confirmation-total">Total: ₹0</h3>
+    <p class="thank-you-msg">We’ll send you a confirmation email shortly. Your items will be shipped soon. ❤️</p>
+    <a href="shop.html"><button>Continue Shopping</button></a>
+  </section>
+  <footer><p>© 2025 Baisaraj Quality Fashions. All rights reserved.</p></footer>
+  <script src="cart.js"></script>
+</body>
+</html>

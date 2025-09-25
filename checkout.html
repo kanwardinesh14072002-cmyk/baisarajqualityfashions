@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Baisaraj Quality Fashions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Baisaraj Quality Fashions</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+  <section class="checkout">
+    <div class="order-summary">
+      <h3>Your Order</h3>
+      <table id="checkout-table"><thead><tr><th>Product</th><th>Qty</th><th>Price (₹)</th></tr></thead><tbody></tbody></table>
+      <h3 id="checkout-total">Total: ₹0</h3>
+    </div>
+    <form id="checkout-form">
+      <h3>Shipping Details</h3>
+      <label>Full Name</label><input type="text" required>
+      <label>Email</label><input type="email" required>
+      <label>Address</label><textarea required></textarea>
+      <h3>Payment Details</h3>
+      <label>Card Number</label><input type="text" placeholder="1234 5678 9012 3456" required>
+      <label>Expiry Date</label><input type="month" required>
+      <label>CVV</label><input type="password" maxlength="3" required>
+      <button type="submit">Place Order</button>
+    </form>
+  </section>
+  <footer><p>© 2025 Baisaraj Quality Fashions. All rights reserved.</p></footer>
+  <script src="cart.js"></script>
+</body>
+</html>
